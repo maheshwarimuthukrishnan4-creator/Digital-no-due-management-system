@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="profile-page">
+
+    <header>
+        <div class="logo">Digital No Due</div>
+
+        <nav>
+            <a href="student-dashboard.html">Dashboard</a>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <section class="dashboard profile-container">
+
+        <h1>My Profile</h1>
+
+        <div class="dash-card profile-card">
+
+            <div style="text-align:center;">
+                <img id="profilePhoto"
+                     src=""
+                     alt="Student Photo"
+                     style="width:130px;height:130px;border-radius:50%;object-fit:cover;display:none;">
+            </div>
+
+            <h2 id="profileName">Student Name</h2>
+
+            <p><strong>Register Number:</strong>
+                <span id="profileRegNo"></span>
+            </p>
+
+            <p><strong>Department:</strong>
+                <span id="profileDepartment"></span>
+            </p>
+
+            <p><strong>Year:</strong>
+                <span id="profileYear"></span>
+            </p>
+
+            <p><strong>Semester:</strong>
+                <span id="profileSemester"></span>
+            </p>
+
+            <hr>
+
+            <h3>Contact Details</h3>
+
+            <p>
+                <strong>Phone Number:</strong>
+                <span id="profilePhone">Not added</span>
+            </p>
+
+            <p>
+                <strong>Email ID:</strong>
+                <span id="profileEmail">Not added</span>
+            </p>
+
+            <button type="button" id="editProfileBtn">
+                Edit Profile
+            </button>
+
+            <div id="editProfileForm" style="display:none; margin-top:20px;">
+
+                <label>Phone Number</label>
+                <input type="tel" id="editPhone" placeholder="Enter phone number">
+
+                <label>Email ID</label>
+                <input type="email" id="editEmail" placeholder="Enter email address">
+
+                <button type="button" id="saveProfileBtn">
+                    Save Changes
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

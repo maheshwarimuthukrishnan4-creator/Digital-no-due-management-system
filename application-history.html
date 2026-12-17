@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Application History</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="dashboard">
+
+        <h1>My Application History</h1>
+
+        <p>View your previous No Due applications.</p>
+
+        <div id="historyList">
+            <p>Loading application history...</p>
+        </div>
+
+        <br>
+
+        <a href="student-dashboard.html">
+            Back to Dashboard
+        </a>
+
+    </section>
+
+    <script>
+
+        function loadHistory() {
+
+            const historyList =
+                document.getElementById("historyList");
+
+           const student = JSON.parse(
+    localStorage.getItem("studentDetails") || "null"
+);
+
+const latestApplication = JSON.parse(
+    localStorage.getItem("noDueApplication") || "null"
+);
+
+const history =
+    student &&
+    latestApplication &&
+    latestApplication.regNo === student.regNo
+        ? [latestApplication]
+        : [];
+
+            if (history.length === 0) {
+
+                historyList.innerHTML = `
+                    <h3>No Application History Found</h3>
+                    <p>Your submitted applications will appear here.</p>
+                `;
+
+                return;
+            }
+
+            historyList.innerHTML = history.map(application => `
+
+                <div class="application-card">
+
+                    <h3>Application Details</h3>
+
+                    <p><b>Name:</b> ${application.name}</p>
+
+                    <p><b>Register Number:</b> ${application.regNo}</p>
+
+                    <p><b>Department:</b> ${application.department}</p>
+
+                    <p><b>Year:</b> ${application.year}</p>
+
+                    <p><b>Semester:</b> ${application.semester}</p>
+
+                    <p><b>Submitted Date:</b> ${application.submittedAt || "Not available"}</p>
+
+                    
+<h3>Overall Status: ${application.status || "Pending"}</h3>
+
+<h3>Subject-wise Status</h3>
+
+<ul>
+    ${(application.subjects || []).map(subject => `
+        <li>
+            <strong>${subject}</strong> :
+            ${(application.subjectStatus || {})[subject] || "Pending"}
+        </li>
+    `).join("")}
+</ul>
+
+                </div>
+
+            `).join("");
+
+        }
+
+        loadHistory();
+
+    </script>
+
+</body>
+</html>

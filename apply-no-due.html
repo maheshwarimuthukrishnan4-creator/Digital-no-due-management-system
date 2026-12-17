@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply No Due</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="application-form">
+
+        <h1>No Due Application Form</h1>
+
+        <form id="noDueForm">
+
+            <label>Student Name</label>
+            <input type="text" id="studentName" readonly required>
+            <label>Register Number</label>
+            <input type="text" id="registerNumber" readonly required>
+            <label>Department</label>
+            <input type="text" id="department" readonly required>
+
+            <label>Year</label>
+            <input type="text" id="year" readonly required>
+
+            <label>Semester</label>
+            <input type="text" id="semester" readonly required>
+            
+<!-- Subject Add / Remove Section -->
+
+<label>Subject Names</label>
+
+<div class="subject-section">
+
+    <input
+        type="text"
+        id="subjectInput"
+        placeholder="Enter subject name"
+    >
+
+    <button type="button" id="addSubjectBtn">
+        Add Subject
+    </button>
+
+    <div id="subjectList"></div>
+
+</div>
+
+
+            <label>Reason for Applying</label>
+            <textarea id="reason"
+            placeholder="Enter your reason"
+            required></textarea>
+
+            <label>Upload Student Photo</label>
+            <input type="file"
+            id="studentPhoto"
+            accept="image/png, image/jpeg">
+
+            <div style="margin-top: 15px;">
+                <img id="photoPreview"
+                src=""
+                alt="Student Photo Preview"
+                style="width:120px; display:none; border-radius:10px;">
+            </div>
+
+            <button type="submit">Submit Application</button>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

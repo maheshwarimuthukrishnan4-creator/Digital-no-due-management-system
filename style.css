@@ -1,0 +1,921 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fb;
+}
+
+/* Navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #1746a2;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+}
+
+.login-btn {
+    background-color: #1746a2;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Home Section */
+.hero {
+    min-height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #1746a2, #5b8def);
+    color: white;
+    padding: 40px 20px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.start-btn {
+    display: inline-block;
+    background-color: white;
+    color: #1746a2;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* About Section */
+.about, .contact {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about h2, .contact h2 {
+    color: #1746a2;
+    margin-bottom: 20px;
+}
+
+.about p, .contact p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Footer */
+footer {
+    background-color: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Student Login Page */
+
+.login-container {
+    width: 350px;
+    margin: 100px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.login-container h1 {
+    color: #1746a2;
+    margin-bottom: 15px;
+}
+
+.login-container p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.login-container form {
+    text-align: left;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #1746a2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: #0d327c;
+}
+
+.login-container a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #1746a2;
+    text-decoration: none;
+}
+
+
+/* Student Dashboard */
+
+.dashboard {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.dashboard h1 {
+    color: #1746a2;
+    margin-bottom: 15px;
+}
+
+.dashboard > p {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.dashboard-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.dash-card {
+    background-color: white;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.dash-card h2 {
+    color: #1746a2;
+    margin-bottom: 15px;
+}
+
+.dash-card p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.dash-card a {
+    display: inline-block;
+    background-color: #1746a2;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* Application Form */
+
+.application-form {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.application-form h1 {
+    text-align: center;
+    color: #1746a2;
+    margin-bottom: 25px;
+}
+
+.application-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.application-form input,
+.application-form select,
+.application-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.application-form textarea {
+    height: 90px;
+}
+
+.application-form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #1746a2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+#statusDetails {
+    margin-top: 25px;
+    text-align: left;
+}
+
+#statusDetails p {
+    padding: 12px;
+    background: #f0f4ff;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+
+/* Teacher Dashboard */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #263248;
+}
+
+.dashboard {
+    padding: 30px;
+}
+
+h1 {
+    color: #172554;
+}
+
+h2 {
+    color: #334155;
+}
+
+.dashboard button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.dashboard button:hover {
+    background: #1d4ed8;
+}
+
+/* TEACHER DASHBOARD */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.dashboard {
+    padding: 35px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.dashboard h1 {
+    font-size: 32px;
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+.dashboard h2 {
+    color: #475569;
+    font-size: 20px;
+}
+
+.dashboard h3 {
+    color: #1e3a8a;
+}
+
+.dashboard button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.dashboard button:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+}
+
+.dashboard > div {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+body {
+    background-color: lightblue !important;
+}
+
+h1 {
+    color: black !important;
+}
+
+
+/* MY PROFILE DESIGN */
+
+.profile-page {
+    background: #eef4ff !important;
+}
+
+.profile-page .profile-container {
+    width: 100%;
+    max-width: 100%;
+    min-height: calc(100vh - 75px);
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-page .profile-container h1 {
+    color: #1746a2 !important;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.profile-page .profile-card {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 35px;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 8px 25px rgba(23, 70, 162, 0.12);
+    text-align: center;
+}
+
+.profile-page #profilePhoto {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #dbeafe;
+    margin-bottom: 18px;
+}
+
+.profile-page #profileName {
+    color: #1746a2;
+    margin-bottom: 25px;
+}
+
+.profile-page .profile-card p {
+    background: #f4f7ff;
+    padding: 13px;
+    border-radius: 8px;
+    margin: 10px 0;
+    text-align: left;
+    color: #334155;
+    overflow-wrap: anywhere;
+}
+
+.profile-page .profile-card hr {
+    margin: 25px 0;
+    border: 0;
+    border-top: 1px solid #dbeafe;
+}
+
+.profile-page .profile-card h3 {
+    color: #1746a2;
+    margin-bottom: 15px;
+}
+
+.profile-page .profile-card button {
+    background: #1746a2;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.profile-page #editProfileForm {
+    text-align: left;
+}
+
+.profile-page #editProfileForm label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #334155;
+}
+
+.profile-page #editProfileForm input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+    .profile-page .profile-card {
+        padding: 22px 16px;
+    }
+
+    .profile-page .profile-container {
+        padding: 25px 15px;
+    }
+}
+
+/* Department Staff Login */
+
+.staff-login-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.staff-login-container {
+    width: 100%;
+    padding: 20px;
+}
+
+.staff-login-card {
+    max-width: 420px;
+    margin: auto;
+    padding: 40px 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.staff-login-card h1 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.staff-login-card p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 30px;
+}
+
+.staff-login-card label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-weight: bold;
+}
+
+.staff-login-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    box-sizing: border-box;
+}
+
+.staff-login-card input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.staff-login-card button {
+    width: 100%;
+    padding: 13px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.staff-login-card button:hover {
+    background: #1d4ed8;
+}
+
+.staff-back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+/* Staff Dashboard Design */
+
+.staff-dashboard-page {
+    background: #f1f5f9;
+    min-height: 100vh;
+}
+
+.staff-dashboard {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.staff-welcome {
+    background: linear-gradient(135deg, #1e40af, #3b82f6);
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.staff-welcome h1 {
+    margin-bottom: 10px;
+}
+
+.staff-welcome p {
+    margin: 0;
+}
+
+.staff-application-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    margin-bottom: 25px;
+}
+
+.staff-application-card h2 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.staff-application-card p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.staff-application-card button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.staff-application-card button:hover {
+    background: #1d4ed8;
+}
+
+/* TEACHER DASHBOARD DESIGN */
+
+.application-card {
+    background: #ffffff;
+    padding: 25px;
+    margin: 25px auto;
+    width: 90%;
+    max-width: 750px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+    border-left: 5px solid #2878d0;
+}
+
+.application-card h3 {
+    color: #174f83;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.application-card p {
+    color: #444;
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+.application-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.application-card li {
+    background: #f2f6fc;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+}
+
+.application-card li strong {
+    color: #174f83;
+    font-size: 17px;
+}
+
+.application-card button {
+    padding: 9px 18px;
+    margin: 10px 8px 5px 0;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+
+.application-card button:first-of-type {
+    background: #198754;
+}
+
+.application-card button:last-of-type {
+    background: #dc3545;
+}
+
+.application-card button:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+#applicationsList {
+    padding: 15px;
+    width: 100%;
+}
+
+/* =================================
+   STAFF DASHBOARD - MODERN DESIGN
+================================= */
+
+.staff-dashboard-page {
+    background: #eef4fb !important;
+    min-height: 100vh;
+}
+
+.staff-dashboard {
+    max-width: 1150px;
+    margin: 35px auto;
+    padding: 25px;
+}
+
+/* Welcome Section */
+
+.staff-welcome {
+    background: linear-gradient(135deg, #123c83, #3985df);
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(23, 70, 162, 0.15);
+}
+
+.staff-welcome h1 {
+    color: white !important;
+    font-size: 30px;
+}
+
+.staff-welcome p {
+    color: #e5efff;
+    font-size: 16px;
+}
+
+/* Main Cards */
+
+.staff-dashboard .staff-application-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    margin: 25px 0;
+    box-shadow: 0 5px 20px rgba(30, 64, 120, 0.08);
+    border: 1px solid #e2eaf5;
+}
+
+.staff-application-card h2,
+.staff-application-card h3 {
+    color: #1746a2;
+    margin-bottom: 15px;
+}
+
+.staff-application-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Teacher Form */
+
+#addTeacherForm {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 0 30px;
+}
+
+#addTeacherForm input,
+#subjectAssignmentForm input,
+#subjectAssignmentForm select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    font-size: 15px;
+    background: #f8fafc;
+    outline: none;
+}
+
+#addTeacherForm input:focus,
+#subjectAssignmentForm input:focus,
+#subjectAssignmentForm select:focus {
+    border-color: #3985df;
+    box-shadow: 0 0 0 3px rgba(57, 133, 223, 0.12);
+}
+
+/* Buttons */
+
+.staff-application-card button {
+    background: linear-gradient(135deg, #1746a2, #3985df);
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.staff-application-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(23, 70, 162, 0.2);
+}
+
+/* Registered Teacher Cards */
+
+#teacherList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#teacherList .teacher-card {
+    background: #f5f9ff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #dbeafe;
+    border-left: 4px solid #3985df;
+    text-align: left;
+}
+
+#teacherList .teacher-card strong {
+    color: #1746a2;
+    font-size: 18px;
+}
+
+/* Subject Assignment Form */
+
+#subjectAssignmentForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 12px;
+    margin: 20px 0;
+    align-items: center;
+}
+
+/* Subject Assignment List */
+
+#subjectAssignmentList {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#subjectAssignmentList .teacher-card {
+    background: #f5f9ff;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #dbeafe;
+    border-left: 4px solid #2563eb;
+}
+
+#subjectAssignmentList .teacher-card strong {
+    color: #1746a2;
+    font-size: 17px;
+}
+
+#subjectAssignmentList .teacher-card p {
+    margin-top: 10px;
+}
+
+/* Student Application Cards in Staff Dashboard */
+
+#staffApplicationsList > .dashboard {
+    background: white;
+    padding: 28px;
+    margin: 22px 0;
+    border-radius: 15px;
+    border: 1px solid #e2eaf5;
+    border-left: 5px solid #3985df;
+    box-shadow: 0 5px 18px rgba(30, 64, 120, 0.07);
+    text-align: left;
+}
+
+#staffApplicationsList .dashboard h3 {
+    color: #1746a2;
+    margin-bottom: 15px;
+}
+
+#staffApplicationsList .dashboard p {
+    margin: 10px 0;
+    color: #475569;
+}
+
+#staffApplicationsList .subject-assignment {
+    background: #f2f7ff;
+    padding: 18px;
+    border-radius: 10px;
+    margin: 12px 0;
+    border: 1px solid #dbeafe;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 650px) {
+
+    .staff-dashboard {
+        padding: 15px;
+    }
+
+    .staff-welcome {
+        padding: 25px;
+    }
+
+    #addTeacherForm,
+    #subjectAssignmentForm {
+        grid-template-columns: 1fr;
+    }
+
+    .staff-dashboard .staff-application-card {
+        padding: 20px;
+    }
+}
+.staff-welcome {
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe) !important;
+    color: #123b70 !important;
+    text-align: center;
+    padding: 30px !important;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.staff-welcome h1,
+.staff-welcome p {
+    color: #123b70 !important;
+    opacity: 1 !important;
+}

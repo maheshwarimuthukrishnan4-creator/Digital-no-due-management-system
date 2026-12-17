@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <h1>Student Registration</h1>
+        <p>Create your student account</p>
+
+        <form id="studentRegisterForm">
+
+            <label>Student Name</label>
+            <input type="text" id="studentName"
+                   placeholder="Enter your name" required>
+
+            <label>Register Number</label>
+            <input type="text" id="registerNo"
+                   placeholder="Enter register number" required>
+
+            <label>Department</label>
+            <input type="text" id="department"
+                   placeholder="Enter department" required>
+
+            <label>Year</label>
+            <select id="year" required>
+                <option value="">Select Year</option>
+                <option value="1st Year">1st Year</option>
+                <option value="2nd Year">2nd Year</option>
+                <option value="3rd Year">3rd Year</option>
+                <option value="4th Year">4th Year</option>
+            </select>
+
+            <label>Semester</label>
+            <select id="semester" required>
+                <option value="">Select Semester</option>
+                <option value="1st Semester">1st Semester</option>
+                <option value="2nd Semester">2nd Semester</option>
+                <option value="3rd Semester">3rd Semester</option>
+                <option value="4th Semester">4th Semester</option>
+                <option value="5th Semester">5th Semester</option>
+                <option value="6th Semester">6th Semester</option>
+                <option value="7th Semester">7th Semester</option>
+                <option value="8th Semester">8th Semester</option>
+            </select>
+
+            <label>Password</label>
+            <input type="password" id="registerPassword"
+                   placeholder="Create password" required>
+
+            <button type="submit">Register</button>
+
+        </form>
+
+        <a href="student-login.html">Already have an account? Login</a>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

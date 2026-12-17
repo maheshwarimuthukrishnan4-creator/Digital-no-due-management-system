@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department Staff Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="staff-dashboard-page">
+
+    <header>
+        <div class="logo">Digital No Due</div>
+        <nav>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <section class="dashboard staff-dashboard">
+
+        <div class="staff-welcome">
+            <h1>Department Staff Dashboard</h1>
+            <p>Welcome, Department Staff!</p>
+        </div>
+
+        <!-- TEACHER MANAGEMENT -->
+
+        <div class="staff-application-card">
+
+            <h2>Teacher Management</h2>
+
+            <p>Add and manage department teachers here.</p>
+
+            <h3>Add New Teacher</h3>
+
+            <form id="addTeacherForm">
+
+                <input type="text" id="teacherName"
+                    placeholder="Enter Teacher Name" required>
+
+                <input type="text" id="newTeacherId"
+                    placeholder="Enter Teacher ID" required>
+
+                <input type="password" id="newTeacherPassword"
+                    placeholder="Enter Password" required>
+
+                <input type="text" id="teacherDepartment"
+                    placeholder="Enter Department" required>
+
+                <button type="submit">Add Teacher</button>
+
+            </form>
+
+            <h3>Registered Teachers</h3>
+
+            <div id="teacherList">
+                <p>No teachers added yet.</p>
+            </div>
+
+            <hr>
+
+            <h3>Subject–Teacher Assignment</h3>
+
+            <p>Assign one teacher for each subject.</p>
+
+            <form id="subjectAssignmentForm">
+                <input type="text" id="assignmentDepartment"
+       placeholder="Enter Department (e.g. CSE)" required>
+
+                <input type="text" id="subjectName"
+                    placeholder="Enter Subject Name" required>
+
+                <select id="subjectTeacher" required>
+                    <option value="">Select Teacher</option>
+                </select>
+
+                <button type="submit">Assign Teacher</button>
+
+            </form>
+
+            <h3>Subject Assignment List</h3>
+
+            <div id="subjectAssignmentList">
+                <p>No subject assignments yet.</p>
+            </div>
+
+        </div>
+
+        <!-- STUDENT APPLICATIONS -->
+
+        <div class="staff-application-card">
+
+            <h2>Student Applications</h2>
+
+            <p>
+                View the latest applications submitted by students.
+            </p>
+
+            <button type="button" id="viewStaffApplications">
+                View Applications
+            </button>
+
+        </div>
+
+        <div id="staffApplicationsList"></div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
