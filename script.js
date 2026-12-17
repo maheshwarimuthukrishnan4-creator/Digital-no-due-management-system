@@ -901,7 +901,7 @@ if (dashboardStudentName) {
 
 // AUTO-FILL STUDENT DETAILS IN APPLICATION FORM
 
-const applicationName = document.getElementById("studentName");
+const applicationName = document.getElementById("registerNumber");
 
 if (applicationName) {
 
